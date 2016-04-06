@@ -5,4 +5,4 @@ To get started, make sure you are connected to us though our various means:
 * [Google Drive](https://drive.google.com/drive/folders/0Bz2F_ULOf9wVfjN5bFR1cEpadWg5dXQ5SEdrOWdXOTctQ2NEaVNPVHk5eEphdmZwR1NVZ3M)
 * [you're already on github](https://github.com/andyras/edumap)
 
-See the getting started guide to get edumap running locally.
+See the [getting started guide](https://github.com/andyras/edumap/wiki/getting-started-guide) to get edumap running locally.
