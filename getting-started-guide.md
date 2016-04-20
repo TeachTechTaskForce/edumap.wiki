@@ -10,4 +10,5 @@
 
 And visit http://localhost:3000/
 
-### Getting Rails up and running on Windows
+### Extra steps for getting Edumap up and running on Windows
+1. Install Postgres to keep the app from screaming about that
