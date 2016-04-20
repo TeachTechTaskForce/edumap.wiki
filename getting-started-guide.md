@@ -9,3 +9,5 @@
     rails s
 
 And visit http://localhost:3000/
+
+### Getting Rails up and running on Windows
