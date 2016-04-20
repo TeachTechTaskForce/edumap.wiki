@@ -11,4 +11,5 @@
 And visit http://localhost:3000/
 
 ### Extra steps for getting Edumap up and running on Windows
-1. Install Postgres to keep the app from screaming about that
+- Install Postgres to keep the app from screaming about that
+  - you might get an error like `[could not connect to server: Permission denied. Is the server running locally and accepting connections on Unix domain socket "/var/pgsql_socket/.s.PGSQL.5432"?]`
