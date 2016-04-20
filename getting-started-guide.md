@@ -1,4 +1,5 @@
 ## In an ideal world
+i.e. Linux or Mac OS, rails + PostgreSQL are installed and running...
     git clone https://github.com/andyras/edumap.git
     cd edumap/edumap
     gem install bundler
