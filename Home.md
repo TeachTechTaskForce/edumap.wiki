@@ -6,3 +6,6 @@ To get started, make sure you are connected to us though our various means:
 * [you're already on github](https://github.com/andyras/edumap)
 
 See the [getting started guide](https://github.com/andyras/edumap/wiki/getting-started-guide) to get edumap running locally.
+
+# Troubleshooting
+[Heroku troubleshooting]
