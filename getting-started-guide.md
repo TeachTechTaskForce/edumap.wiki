@@ -1,7 +1,8 @@
 ## In an ideal world
 i.e. Linux or Mac OS, rails + PostgreSQL are installed and running...
+*the gem JSON is not compatible with Ruby 2.4.0 so stick with 2.3.X*
 
-    git clone https://github.com/andyras/edumap.git
+    git clone https://github.com/TeachTechTaskForce/edumap.git
     cd edumap/edumap
     gem install bundler
     bundle install
